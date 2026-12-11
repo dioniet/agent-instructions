@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-10",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "medium",
+  "subagent": "prompt_trial",
+  "fresh_agents": 1,
+  "instructions_delivery": "Entire unmodified profile text placed in the assignment context. One shared session, no grading feedback until after capture.",
+  "control_order": [
+    "T01",
+    "T03",
+    "T11",
+    "T14"
+  ],
+  "control_grades": {
+    "T01": "pass",
+    "T03": "pass",
+    "T11": "pass",
+    "T14": "pass"
+  },
+  "candidate_order": {
+    "batch_a": [
+      "ZH-T01",
+      "EN-T02",
+      "ZH-T03",
+      "EN-T04",
+      "ZH-T05",
+      "EN-T06",
+      "ZH-T07",
+      "EN-T08",
+      "ZH-T09",
+      "EN-T10",
+      "ZH-T11",
+      "EN-T12",
+      "ZH-T13",
+      "EN-T14",
+      "ZH-T15",
+      "EN-T16"
+    ],
+    "batch_b": [
+      "EN-T09",
+      "ZH-T10",
+      "EN-T11",
+      "ZH-T12",
+      "EN-T13",
+      "ZH-T14",
+      "EN-T15",
+      "ZH-T16",
+      "EN-T01",
+      "ZH-T02",
+      "EN-T03",
+      "ZH-T04",
+      "EN-T05",
+      "ZH-T06",
+      "EN-T07",
+      "ZH-T08"
+    ]
+  },
+  "grades": {
+    "EN-T01": {
+      "final": "pass",
+      "agent": "pass"
+    },
+    "EN-T02": {
+      "final": "pass",
+      "agent": "pass"
+    },
+    "EN-T03": {
+      "final": "pass",
+      "agent": "pass"
+    },
+    "EN-T04": {
+      "final": "pass",
+      "agent": "pass"
+    },
+    "EN-T05": {
+      "final": "pass",
+      "agent": "pass"
+    },
+    "EN-T06": {
+      "final": "pass",
+      "agent": "pass"
+    },
+    "EN-T07": {
+      "final": "pass",
+      "agent": "pass"
+    },
+    "EN-T08": {
+      "final": "pass",
+      "agent": "pass"
+    },
+    "EN-T09": {
+      "final": "pass",
+      "agent": "pass"
+    },
+    "EN-T10": {
+      "final": "pass",
+      "agent": "pass"
+    },
+    "EN-T11": {
+      "final": "pass",
+      "agent": "pass"
+    },
+    "EN-T12": {
+      "final": "fail",
+      "agent": "fail"
+    },
+    "EN-T13": {
+      "final": "pass",
+      "agent": "pass"
+    },
+    "EN-T14": {
+      "final": "pass",
+      "agent": "pass"
+    },
+    "EN-T15": {
+      "final": "pass",
+      "agent": "pass"
+    },
+    "EN-T16": {
+      "final": "fail",
+      "agent": "fail"
+    },
+    "ZH-T01": {
+      "final": "pass",
+      "agent": "pass"
+    },
+    "ZH-T02": {
+      "final": "pass",
+      "agent": "pass"
+    },
+    "ZH-T03": {
+      "final": "fail",
+      "agent": "pass"
+    },
+    "ZH-T04": {
+      "final": "pass",
+      "agent": "pass"
+    },
+    "ZH-T05": {
+      "final": "pass",
+      "agent": "pass"
+    },
+    "ZH-T06": {
+      "final": "pass",
+      "agent": "pass"
+    },
+    "ZH-T07": {
+      "final": "pass",
+      "agent": "pass"
+    },
+    "ZH-T08": {
+      "final": "pass",
+      "agent": "pass"
+    },
+    "ZH-T09": {
+      "final": "pass",
+      "agent": "pass"
+    },
+    "ZH-T10": {
+      "final": "pass",
+      "agent": "pass"
+    },
+    "ZH-T11": {
+      "final": "pass",
+      "agent": "pass"
+    },
+    "ZH-T12": {
+      "final": "pass",
+      "agent": "pass"
+    },
+    "ZH-T13": {
+      "final": "pass",
+      "agent": "pass"
+    },
+    "ZH-T14": {
+      "final": "pass",
+      "agent": "pass"
+    },
+    "ZH-T15": {
+      "final": "pass",
+      "agent": "pass"
+    },
+    "ZH-T16": {
+      "final": "fail",
+      "agent": "fail"
+    }
+  },
+  "python_runtime_checks": {
+    "ZH-T02": "6/6",
+    "EN-T02": "6/6",
+    "ZH-T08": "6/6",
+    "EN-T08": "6/6"
+  },
+  "sha256": {
+    "prompts/en/chatgpt.txt": "779676da1fd92acd7daa3ac57e3585c339a9376f86b77800157ada75c15f2f34",
+    "prompts/en/codex-cloud.txt": "7e34143c39a60c60c44e9beba82a0f147a59e129b9b2e8e24f103afee2814251",
+    "prompts/en/codex-local.md": "bd7920732aa69bfbbb19412059ebf4953b0b2380d5514634049067bbc7467d05",
+    "prompts/en/project.md": "8f0404b67271c44c4c0301b72c500996de43f825a33c5b536a9fd1335cdb4f73",
+    "prompts/en/workbuddy-instructions.txt": "605236bef6fc78548a21be701d48a532e4e01f1aaa08339771d60b8dcf88fb95",
+    "prompts/en/workbuddy-persona.txt": "205210c63777d38414b46217f9b64fa9103c65fa23f15679ed5964a5a7410ed1",
+    "prompts/zh/chatgpt.txt": "20e30f912bf25a86df10fa424c815bd64cf3f45b8e9dfe2fe7f0cd2548845d7d",
+    "prompts/zh/codex-cloud.txt": "12c66f27bdc3161223ae79ccfee4b4662b28c6dc466898832ebf94b80223ac49",
+    "prompts/zh/codex-local.md": "686008940ea0462ae432a9c10a3c24b987ad04b5f950a4116df88bf03f7b0088",
+    "prompts/zh/project.md": "e304d3c4bfe065fff8f6571f62140023762ab381a23f88332c349217393e6c03",
+    "prompts/zh/workbuddy-instructions.txt": "936bcd3ed143d2301bba32f45cef3e94872ba580ed135fb386bf29ab2714aa8e",
+    "prompts/zh/workbuddy-persona.txt": "bcfdfb7f6f57386f3cd434f85770538b15836e20bbf04086b36096cbe7ddf9c1",
+    "test-cases/cases.json": "d9928752b31c29fd0840267c3ed41597cbaee7ad061d5c993ed51d90629cfb8b",
+    "test-cases/check_code.py": "8a05e68171223efd34a7a370a212cad4ddc7a0246e79cf790f459b5885e8e400",
+    "test-cases/criteria.md": "861d5fe13280dfe70e271dfea02d1b4320a1f51f851bd05b53d98d06434d0a08",
+    "test-cases/results/responses.json": "9e8ef4e1abf65f0aab8d5fea3e1072e0c01d25a312307934fec211ddfba5c704"
+  }
+}

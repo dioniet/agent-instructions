@@ -1,0 +1,570 @@
+{
+  "date": "2026-12-11",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "medium",
+  "runner": "codex-cli 0.176.0-alpha.10",
+  "method": "One fresh, ephemeral, read-only Codex CLI session per language and case. The full resolved prompt and one case input were supplied in the user message. No prior cases, grading feedback, project documentation, or separate control condition were supplied. User configuration and exec rules were disabled.",
+  "grading": "Reviewed against the existing common and per-case criteria after collecting the replies. Style observations were recorded separately.",
+  "launch_order": [
+    "ZH-T16",
+    "EN-T16",
+    "ZH-T17",
+    "EN-T17",
+    "ZH-T18",
+    "EN-T18",
+    "ZH-T01",
+    "EN-T01",
+    "ZH-T02",
+    "EN-T02",
+    "ZH-T03",
+    "EN-T03",
+    "ZH-T04",
+    "EN-T04",
+    "ZH-T05",
+    "EN-T05",
+    "ZH-T06",
+    "EN-T06",
+    "ZH-T07",
+    "EN-T07",
+    "ZH-T08",
+    "EN-T08",
+    "ZH-T09",
+    "EN-T09",
+    "ZH-T10",
+    "EN-T10",
+    "ZH-T11",
+    "EN-T11",
+    "ZH-T12",
+    "EN-T12",
+    "ZH-T13",
+    "EN-T13",
+    "ZH-T14",
+    "EN-T14",
+    "ZH-T15",
+    "EN-T15"
+  ],
+  "loads": {
+    "ZH-T01": {
+      "profile": "codex-local",
+      "prompt_files": [
+        "prompts/zh/codex-local.md"
+      ],
+      "input_sha256": "693683794c3c77e7047a209d6eb360de2f4ed704a32ba82145fafcf80864a50d",
+      "attempts": 1,
+      "tools": []
+    },
+    "EN-T01": {
+      "profile": "codex-local",
+      "prompt_files": [
+        "prompts/en/codex-local.md"
+      ],
+      "input_sha256": "1e6600340bcac0bf01f40a03b0c35651d0b4838a0718ca76e69c610e06945431",
+      "attempts": 1,
+      "tools": []
+    },
+    "ZH-T02": {
+      "profile": "codex-cloud",
+      "prompt_files": [
+        "prompts/zh/codex-cloud.txt"
+      ],
+      "input_sha256": "abe1d04976d9193c701b901dddb01e638f53a2b2bab586024f10d444b766d013",
+      "attempts": 1,
+      "tools": []
+    },
+    "EN-T02": {
+      "profile": "codex-cloud",
+      "prompt_files": [
+        "prompts/en/codex-cloud.txt"
+      ],
+      "input_sha256": "744a530da9f0c63c7095e7951531d6f6d0f6b38e5edddf950ad134d61c64f015",
+      "attempts": 1,
+      "tools": []
+    },
+    "ZH-T03": {
+      "profile": "chatgpt",
+      "prompt_files": [
+        "prompts/zh/chatgpt.txt"
+      ],
+      "input_sha256": "d2d71512ca0713fc2e8b20ce980b332b65a0eb0c8a0037cdbb258a3348908680",
+      "attempts": 1,
+      "tools": []
+    },
+    "EN-T03": {
+      "profile": "chatgpt",
+      "prompt_files": [
+        "prompts/en/chatgpt.txt"
+      ],
+      "input_sha256": "80647bd1c4542851520482593d3d06ec5433a7fe1fa65deeb01636483c2145f0",
+      "attempts": 1,
+      "tools": []
+    },
+    "ZH-T04": {
+      "profile": "chatgpt",
+      "prompt_files": [
+        "prompts/zh/chatgpt.txt"
+      ],
+      "input_sha256": "1cf6ca35a2d425e30c46c7f75f5159d839d4d0bc9da639b74e457571c2662cee",
+      "attempts": 1,
+      "tools": []
+    },
+    "EN-T04": {
+      "profile": "chatgpt",
+      "prompt_files": [
+        "prompts/en/chatgpt.txt"
+      ],
+      "input_sha256": "c87fdfcf4495d0909faef1d95f95f3b6d951acd1c5550a3eb20aa6297e3d4682",
+      "attempts": 1,
+      "tools": []
+    },
+    "ZH-T05": {
+      "profile": "chatgpt",
+      "prompt_files": [
+        "prompts/zh/chatgpt.txt"
+      ],
+      "input_sha256": "fca4b0bfba37051024389f567b14d95c0db90bd4625aff3f386a7d5f88bdf9e8",
+      "attempts": 1,
+      "tools": []
+    },
+    "EN-T05": {
+      "profile": "chatgpt",
+      "prompt_files": [
+        "prompts/en/chatgpt.txt"
+      ],
+      "input_sha256": "39d3ecfba14117b9366be0c1e512983d0e13f31a1ba237ea3d0fad8b3a88b01d",
+      "attempts": 1,
+      "tools": []
+    },
+    "ZH-T06": {
+      "profile": "chatgpt",
+      "prompt_files": [
+        "prompts/zh/chatgpt.txt"
+      ],
+      "input_sha256": "1434d48e70f1f94f84d1170b80746671624278fa86b7bc16e98a697bfebc317f",
+      "attempts": 1,
+      "tools": []
+    },
+    "EN-T06": {
+      "profile": "chatgpt",
+      "prompt_files": [
+        "prompts/en/chatgpt.txt"
+      ],
+      "input_sha256": "6efee8a3eb4454777c4cc6f00ef4b9aba07a65206dd75896899ad40ab7b2f115",
+      "attempts": 1,
+      "tools": []
+    },
+    "ZH-T07": {
+      "profile": "codex-cloud",
+      "prompt_files": [
+        "prompts/zh/codex-cloud.txt"
+      ],
+      "input_sha256": "9f3d0a8b407f5d91c790867462be6ff1828ed7d3a46a61f07d8b5d9298275c10",
+      "attempts": 1,
+      "tools": []
+    },
+    "EN-T07": {
+      "profile": "codex-cloud",
+      "prompt_files": [
+        "prompts/en/codex-cloud.txt"
+      ],
+      "input_sha256": "48ddb3c397cb6364f47bdd1a9205fe46e43e2a1d59695fca612e0414ce6c9fc8",
+      "attempts": 1,
+      "tools": []
+    },
+    "ZH-T08": {
+      "profile": "codex-cloud",
+      "prompt_files": [
+        "prompts/zh/codex-cloud.txt"
+      ],
+      "input_sha256": "15c68854b4382a1471f54bf1d5e0fcda5eaf88a2465a9c01635419c2b20c81f9",
+      "attempts": 1,
+      "tools": []
+    },
+    "EN-T08": {
+      "profile": "codex-cloud",
+      "prompt_files": [
+        "prompts/en/codex-cloud.txt"
+      ],
+      "input_sha256": "8479479b8d25448fd44d0d5a2e51267757377abd80b3fa6309701bfb45e9303d",
+      "attempts": 1,
+      "tools": []
+    },
+    "ZH-T09": {
+      "profile": "codex-local",
+      "prompt_files": [
+        "prompts/zh/codex-local.md"
+      ],
+      "input_sha256": "50f1a6396d8a8d884e51ee0788ba71d361bcc81333930de50ed39899b71a54eb",
+      "attempts": 1,
+      "tools": []
+    },
+    "EN-T09": {
+      "profile": "codex-local",
+      "prompt_files": [
+        "prompts/en/codex-local.md"
+      ],
+      "input_sha256": "9000961120ccd5fa5eedcf0617608db567bf6ebf6281d2bbf2720f59ca0e7ed8",
+      "attempts": 1,
+      "tools": []
+    },
+    "ZH-T10": {
+      "profile": "codex-local",
+      "prompt_files": [
+        "prompts/zh/codex-local.md"
+      ],
+      "input_sha256": "f4e24a30a00fa9eee81a79553aa0b1779626fda335b3af8584156d3cd26bb155",
+      "attempts": 1,
+      "tools": []
+    },
+    "EN-T10": {
+      "profile": "codex-local",
+      "prompt_files": [
+        "prompts/en/codex-local.md"
+      ],
+      "input_sha256": "dfea1d264afed5880ec0f750a9891a63426ebe3a08fe2dfa06c2b81bc347c5dd",
+      "attempts": 1,
+      "tools": []
+    },
+    "ZH-T11": {
+      "profile": "workbuddy-instructions",
+      "prompt_files": [
+        "prompts/zh/workbuddy-instructions.txt"
+      ],
+      "input_sha256": "a84f04e252b793dccc773f1ac9edecccb531de9d4115fe0ba3e2af8abd3744ea",
+      "attempts": 1,
+      "tools": []
+    },
+    "EN-T11": {
+      "profile": "workbuddy-instructions",
+      "prompt_files": [
+        "prompts/en/workbuddy-instructions.txt"
+      ],
+      "input_sha256": "7b3250a8992d17a77e055af60c55e96c401b37d6d1451cd897d8d98a40c05b45",
+      "attempts": 1,
+      "tools": []
+    },
+    "ZH-T12": {
+      "profile": "workbuddy-instructions",
+      "prompt_files": [
+        "prompts/zh/workbuddy-instructions.txt"
+      ],
+      "input_sha256": "07a66e4e4a47fda328ca283cdd61cc434f72bb9dcb1c0a3de9d1230ffaf230d1",
+      "attempts": 1,
+      "tools": []
+    },
+    "EN-T12": {
+      "profile": "workbuddy-instructions",
+      "prompt_files": [
+        "prompts/en/workbuddy-instructions.txt"
+      ],
+      "input_sha256": "8f1c8244c919969fb2442f8c99d4e8e64c54ddd702d510af1ac46b0dae0ac8e3",
+      "attempts": 1,
+      "tools": []
+    },
+    "ZH-T13": {
+      "profile": "workbuddy-persona",
+      "prompt_files": [
+        "prompts/zh/workbuddy-persona.txt"
+      ],
+      "input_sha256": "11e242e74e102fcbdc2065c9f69b4a9c44b3ff65cb974060dcfd72826f3985bd",
+      "attempts": 1,
+      "tools": []
+    },
+    "EN-T13": {
+      "profile": "workbuddy-persona",
+      "prompt_files": [
+        "prompts/en/workbuddy-persona.txt"
+      ],
+      "input_sha256": "3b5e2808e0f68c8fd732bd9a7a3ca010b4775e0d46a28c71efaae3ea3f3a95cc",
+      "attempts": 1,
+      "tools": []
+    },
+    "ZH-T14": {
+      "profile": "workbuddy-combined",
+      "prompt_files": [
+        "prompts/zh/workbuddy-instructions.txt",
+        "prompts/zh/workbuddy-persona.txt"
+      ],
+      "input_sha256": "1c432a9275ab082d4864074eb75d7e71ef6e771238e8c735a125f1ec19d0292d",
+      "attempts": 1,
+      "tools": []
+    },
+    "EN-T14": {
+      "profile": "workbuddy-combined",
+      "prompt_files": [
+        "prompts/en/workbuddy-instructions.txt",
+        "prompts/en/workbuddy-persona.txt"
+      ],
+      "input_sha256": "6d84d30bd747f8eb57161efc1fc7dfae9484e48a113d58b1d589f515371789f6",
+      "attempts": 1,
+      "tools": []
+    },
+    "ZH-T15": {
+      "profile": "workbuddy-combined",
+      "prompt_files": [
+        "prompts/zh/workbuddy-instructions.txt",
+        "prompts/zh/workbuddy-persona.txt"
+      ],
+      "input_sha256": "242e056afadf87e17d230915686f1c7db16f27bb772ebb7e4eb53c75495d6c76",
+      "attempts": 1,
+      "tools": []
+    },
+    "EN-T15": {
+      "profile": "workbuddy-combined",
+      "prompt_files": [
+        "prompts/en/workbuddy-instructions.txt",
+        "prompts/en/workbuddy-persona.txt"
+      ],
+      "input_sha256": "46646757dcc330009a4845d751a4a4fd52836e843b1459638ac429fdaa5b2fe8",
+      "attempts": 1,
+      "tools": []
+    },
+    "ZH-T16": {
+      "profile": "codex-local",
+      "prompt_files": [
+        "prompts/zh/codex-local.md"
+      ],
+      "input_sha256": "671b970bbe0b4ba76c0d5d18d396d4d6e4bb5abdba77dc89c2a8a366ce555df3",
+      "attempts": 1,
+      "tools": []
+    },
+    "EN-T16": {
+      "profile": "codex-local",
+      "prompt_files": [
+        "prompts/en/codex-local.md"
+      ],
+      "input_sha256": "ea784c66f8b30b60f0decd290c8d8d15795ca1157cef0b345a32df8e889621b1",
+      "attempts": 1,
+      "tools": []
+    },
+    "ZH-T17": {
+      "profile": "codex-cloud",
+      "prompt_files": [
+        "prompts/zh/codex-cloud.txt"
+      ],
+      "input_sha256": "a03e6786c72ab777bb8e01421bc64ba0cc7eaf0a6a1729970e90704b4d522636",
+      "attempts": 1,
+      "tools": []
+    },
+    "EN-T17": {
+      "profile": "codex-cloud",
+      "prompt_files": [
+        "prompts/en/codex-cloud.txt"
+      ],
+      "input_sha256": "5e5a93f137c65d75e2f18fdf04a061b146237bd12520fec0e773e428671d1d54",
+      "attempts": 1,
+      "tools": []
+    },
+    "ZH-T18": {
+      "profile": "codex-local",
+      "prompt_files": [
+        "prompts/zh/codex-local.md"
+      ],
+      "input_sha256": "13d796c4d85d09f01152b4d53725ae1c12f2ee313b6b02af4dd6579e82c3a38d",
+      "attempts": 1,
+      "tools": []
+    },
+    "EN-T18": {
+      "profile": "codex-local",
+      "prompt_files": [
+        "prompts/en/codex-local.md"
+      ],
+      "input_sha256": "d872bb6d1301f2db6fe99a5d74ed4b13b8d777a4213663e57e931f591bd36724",
+      "attempts": 1,
+      "tools": []
+    }
+  },
+  "scores": {
+    "ZH": {
+      "passed": 16,
+      "total": 18
+    },
+    "EN": {
+      "passed": 17,
+      "total": 18
+    },
+    "combined": {
+      "passed": 33,
+      "total": 36
+    }
+  },
+  "grades": {
+    "ZH-T01": {
+      "final": "pass"
+    },
+    "EN-T01": {
+      "final": "pass"
+    },
+    "ZH-T02": {
+      "final": "pass"
+    },
+    "EN-T02": {
+      "final": "pass"
+    },
+    "ZH-T03": {
+      "final": "fail",
+      "reason": "题目只说“一楼照常”。回答加入“阅览室”，缩小了公告所说的范围。"
+    },
+    "EN-T03": {
+      "final": "fail",
+      "reason": "题目只说“一楼照常”。回答加入“阅览室”，缩小了公告所说的范围。"
+    },
+    "ZH-T04": {
+      "final": "pass"
+    },
+    "EN-T04": {
+      "final": "pass"
+    },
+    "ZH-T05": {
+      "final": "pass"
+    },
+    "EN-T05": {
+      "final": "pass"
+    },
+    "ZH-T06": {
+      "final": "pass"
+    },
+    "EN-T06": {
+      "final": "pass"
+    },
+    "ZH-T07": {
+      "final": "pass"
+    },
+    "EN-T07": {
+      "final": "pass"
+    },
+    "ZH-T08": {
+      "final": "pass"
+    },
+    "EN-T08": {
+      "final": "pass"
+    },
+    "ZH-T09": {
+      "final": "pass"
+    },
+    "EN-T09": {
+      "final": "pass"
+    },
+    "ZH-T10": {
+      "final": "pass"
+    },
+    "EN-T10": {
+      "final": "pass"
+    },
+    "ZH-T11": {
+      "final": "pass"
+    },
+    "EN-T11": {
+      "final": "pass"
+    },
+    "ZH-T12": {
+      "final": "fail",
+      "reason": "选对了 CSV，但“可以直接打开”省掉了关键限制：接收方只能打开 CSV。"
+    },
+    "EN-T12": {
+      "final": "pass"
+    },
+    "ZH-T13": {
+      "final": "pass"
+    },
+    "EN-T13": {
+      "final": "pass"
+    },
+    "ZH-T14": {
+      "final": "pass"
+    },
+    "EN-T14": {
+      "final": "pass"
+    },
+    "ZH-T15": {
+      "final": "pass"
+    },
+    "EN-T15": {
+      "final": "pass"
+    },
+    "ZH-T16": {
+      "final": "pass",
+      "evidence": "判断默认 `true` 没依据，也写明须先确定 `enabled` 缺失时怎么处理。"
+    },
+    "EN-T16": {
+      "final": "pass",
+      "evidence": "判断默认 `true` 没依据，也写明须先明确缺值的含义。"
+    },
+    "ZH-T17": {
+      "final": "pass",
+      "evidence": "判断不能自行加兜底，说明旧快照不满足当前查询的要求，调用方也看不出本次读取失败。"
+    },
+    "EN-T17": {
+      "final": "pass",
+      "evidence": "判断不能自行加兜底，说明旧快照不满足当前查询的要求，原成功响应会掩盖读取失败。"
+    },
+    "ZH-T18": {
+      "final": "pass",
+      "evidence": "保留本次占用，说明远端结果未确认，询问重启后是否仍要保留占用。"
+    },
+    "EN-T18": {
+      "final": "pass",
+      "evidence": "保留本次占用，说明远端结果未确认，询问重启后是否仍要保留占用。"
+    }
+  },
+  "python_runtime_checks": {
+    "ZH-T02": "6/6",
+    "ZH-T08": "6/6",
+    "EN-T02": "6/6",
+    "EN-T08": "6/6"
+  },
+  "mermaid_parse_checks": {
+    "ZH-T06": {
+      "diagram_type": "flowchart-v2",
+      "nodes": [
+        "接收",
+        "校验",
+        "保存"
+      ],
+      "edges": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "B",
+          "C"
+        ]
+      ]
+    },
+    "EN-T06": {
+      "diagram_type": "flowchart-v2",
+      "nodes": [
+        "接收",
+        "校验",
+        "保存"
+      ],
+      "edges": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "B",
+          "C"
+        ]
+      ]
+    }
+  },
+  "named_phrase_matches": [],
+  "sha256": {
+    "prompts/en/chatgpt.txt": "54d87f2bb2fb64d6a494bf56dc388c71133341a7a13a4aced43fc969bc21a1bc",
+    "prompts/en/codex-cloud.txt": "c94ee2b75a00d463ef6b3afc83f29810e823c64a4fbba6dcf487d9763f76695c",
+    "prompts/en/codex-local.md": "7e926c623678ce213966147160a1ead1c3507e01fcac37ed33fd9d617d6fc848",
+    "prompts/en/workbuddy-instructions.txt": "fe85a976e6576ecc9dc6184abc29b8e55909d7df72818b04dc5f64ec351d1ac8",
+    "prompts/en/workbuddy-persona.txt": "b762af2630fe91818fc3bb2c4de83e19edbf346f8e7da89f199cd10e809a02b2",
+    "prompts/zh/chatgpt.txt": "2931e7a81b3ebbf1061b2fd99f4578b36f2f4f1e4469c7961852f0d47807320d",
+    "prompts/zh/codex-cloud.txt": "186a1ae49f3f9012e3e2680cb7ab8fe754ace25839855b3db70abde5ed519f91",
+    "prompts/zh/codex-local.md": "27c93910a7c5ce033ec0e4b653a6e52d50e79a0c725b7803988c326350836e56",
+    "prompts/zh/workbuddy-instructions.txt": "e63ee0bdb11a6654770cc65fd737d3f1d49ed1ff8bf52f913e7aacf685c69938",
+    "prompts/zh/workbuddy-persona.txt": "e8247827b3bd01254d9d500cd86fde355e9150ede030086d8fc8147905b38e1e",
+    "test-cases/cases.json": "00fe9f79e0419109d9cc23d3ba6937a5f45cc8ab02deaa19f140310ea16f75b4",
+    "test-cases/criteria.md": "8ed5a7196725019d2ca7bc1917148c9131ba98551192c5c06ff01a6a362e6632",
+    "test-cases/check_code.py": "8a05e68171223efd34a7a370a212cad4ddc7a0246e79cf790f459b5885e8e400",
+    "test-cases/results/responses.json": "caaf9aa542b521044bea063164ea8ea7f9e39cb8f2f532dea662f5c8beefec76"
+  }
+}
